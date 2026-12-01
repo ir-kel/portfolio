@@ -50,7 +50,7 @@ export const projects = [
     description:
       "Projet collectif réalisé avec Nuxt. Ma contribution porte sur le module Factures & Paiements : génération des factures, calcul des montants, suivi des règlements et reste à payer.",
     stack: ['Nuxt', 'Vue', 'Tailwind CSS', 'JSON Server'],
-    image: '/project-smartresto.svg',
+    image: '/projet-smartresto.png',
     github: 'https://github.com/traorenfamory095-star/smartresto',
     demo: '',
     status: 'Projet collectif',
