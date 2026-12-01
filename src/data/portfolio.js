@@ -38,7 +38,7 @@ export const projects = [
     description:
       'Application React de gestion de projets et de tâches. Elle comprend une connexion pédagogique, les opérations CRUD, les filtres, la recherche et un tableau de bord de progression.',
     stack: ['React', 'Vite', 'React Router', 'JSON Server'],
-    image: '/project-taskflow.svg',
+    image: '/projet-taskflow.png',
     github: 'https://github.com/ir-kel/taskflow-react',
     demo: '',
     status: 'Projet individuel',
