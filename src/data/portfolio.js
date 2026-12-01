@@ -26,7 +26,7 @@ export const projects = [
     description:
       "Application de quiz réalisée en équipe avec JavaScript natif. J'ai développé l'éditeur de questions personnelles : validation, sauvegarde locale, suppression et import/export JSON.",
     stack: ['HTML5', 'CSS3', 'JavaScript', 'LocalStorage'],
-    image: '/project-quizzy.svg',
+    image: '/projet-quizzy.png',
     github: 'https://github.com/shammah-lab/Quizzy-Application-PrimeTek-26',
     demo: '',
     status: 'Projet collectif',
